@@ -103,7 +103,10 @@ function answer(id, mid) {
   const L = DATA.levels[id], t = $('tx');
   $('ans').hidden = true; document.querySelector('.phone').classList.remove('ringing'); t.hidden = false;
   t.innerHTML = L.lines.map(x => `<p>${x}</p>`).join('');
-  if (L.audio) new Audio(L.audio).play().catch(() => t.insertAdjacentHTML('afterbegin', '<small>ยังไม่มีไฟล์เสียง แสดงเป็นข้อความแทน</small>'));
+  if (L.audio) {
+    const pr = new Audio(L.audio).play(), miss = () => t.insertAdjacentHTML('afterbegin', '<small>ยังไม่มีไฟล์เสียง แสดงเป็นข้อความแทน</small>');
+    if (pr && pr.catch) pr.catch(miss); else miss();
+  }
   $('act').hidden = false; start(id, mid);
 }
 function start(id, mid) {
@@ -136,4 +139,8 @@ function checkOrd(id, mid) {
 }
 function next(mid, id) { const m = mod(mid), i = m.levels.indexOf(id) + 1; i < m.levels.length ? level(m.levels[i], mid) : home(); }
 
-S.user ? home() : gate();
+function boot() {
+  const l = $('ld'); if (l) l.classList.add('out');
+  setTimeout(() => S.user ? home() : gate(), l ? 350 : 0);
+}
+setTimeout(boot, 1500); // แสดงหน้าโหลดดิ้งอย่างน้อย 1.5 วินาที
