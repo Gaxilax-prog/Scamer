@@ -15,9 +15,8 @@ const CONFIG = {
     D: { img: "assets/img/part-d.jpg", desc: "ถ้าโอนเงินไปแล้ว ต้องทำอะไร ติดต่อใคร ตามลำดับไหน" }
   },
   contacts: [ // ช่องทางติดต่อผู้พัฒนา (แก้เอง)
-    { icon: "mail", label: "อีเมล", value: "your@email.com", href: "modisara2830@gmail.com" },
-    { icon: "phone", label: "โทรศัพท์", value: "0XX-XXX-XXXX", href: "tel:062-357-5607" },
-    { icon: "globe", label: "เว็บไซต์/โซเชียล", value: "
-https://www.instagram.com/gamitri.bargha.zi?lqvp=aWp0N2Z3dWFwaG02", href: "#" }
+    { icon: "mail", label: "อีเมล", value: "modisara2830@gmail.com", href: "mailto:modisara2830@gmail.com" },
+    { icon: "phone", label: "โทรศัพท์", value: "062-357-5607", href: "tel:0623575607" },
+    { icon: "globe", label: "Instagram", value: "gamitri.bargha.zi", href: "https://www.instagram.com/gamitri.bargha.zi" }
   ]
 };
