@@ -2,11 +2,11 @@
 const CONFIG = {
   title: "หยุด ตรวจ ถาม",
   SHEET_URL: "https://script.google.com/macros/s/AKfycbx_LodG_Jlt7OTBa8N4NcBpjjor5Lh-W-LbH2ENj2yLLIw6zNuh0UYuM5k0wlzynOZfuQ/exec", // วาง URL ของ Apps Script (ลงท้าย /exec) เพื่อบันทึกลง Google Sheet
-  banner: "assets/img/banner-login.jpg",   // แบนเนอร์หน้าเข้าสู่ระบบ
-  homeBanner: "assets/img/banner-home.jpg", // แบนเนอร์หน้าโฮม
+  banner: "https://drive.google.com/file/d/18oOaIqvZbyAO3aycrZt_SLYonnUNmKWJ/view?usp=drive_link",   // แบนเนอร์หน้าเข้าสู่ระบบ
+  homeBanner: "https://drive.google.com/file/d/18oOaIqvZbyAO3aycrZt_SLYonnUNmKWJ/view?usp=drive_link", // แบนเนอร์หน้าโฮม
   heroTitle: "รู้ทันมิจฉาชีพยุค AI",
   heroSub: "เรียนรู้วิธีสังเกตสถานการณ์และตรวจสอบตัวตน ผ่านบทเรียนและสถานการณ์จำลอง",
-  roles: ["อาจารย์ผู้ตรวจงาน", "ผู้ร่วมทดสอบ", "ผู้พัฒนา"],
+  roles: ["อาจารย์ผู้ตรวจงาน", "ผู้ใช้งาน", "ผู้พัฒนา"],
   consent: "ยินยอมให้เก็บชื่อ อีเมล และผลการเล่น เพื่อใช้ประเมินผลงานรายวิชานี้เท่านั้น",
   parts: { // รูปและคำอธิบายของการ์ดแต่ละพาร์ท
     A: { img: "assets/img/part-a.jpg", desc: "เมื่อเสียงหรือภาพของคนใกล้ตัวอาจไม่ใช่คนจริง เรียนรู้วิธียืนยันตัวตนนอกช่องทาง" },
